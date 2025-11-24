@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Sitio Web</title>
+    <style>
+      /* Enlace "Saltar al contenido" */
+      .skip-link {
+        position: absolute;
+        top: -40px;
+        left: 0;
+        background: #000;
+        color: #fff;
+        padding: 8px;
+        z-index: 100;
+        text-decoration: none;
+      }
+      .skip-link:focus {
+        top: 0;
+      }
+
+      /* Navegación con Flexbox */
+      nav ul {
+        display: flex;
+        list-style: none;
+        background: #4caf50;
+        padding: 0;
+        margin: 0;
+        justify-content: center;
+      }
+      nav li {
+        margin: 0 15px;
+      }
+      nav a {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        padding: 10px;
+      }
+      nav a:hover {
+        background: #45a049;
+        border-radius: 5px;
+        transition: 0.3s;
+      }
+
+      /* Estilo general */
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      section {
+        padding: 20px;
+      }
+      footer {
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 10px;
+      }
+
+      /* Modelo de caja para imágenes */
+      .imagen {
+        border: 5px solid #4caf50;
+        padding: 5px;
+        border-radius: 10px;
+        width: 100%;
+        max-width: 300px;
+        margin: 10px auto;
+        display: block;
+      }
+
+      /* Galería con Grid */
+      .galeria {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+
+      /* Pseudo-clase nth-child para bordes diferentes */
+      .galeria img:nth-child(odd) {
+        border-radius: 20px;
+      }
+      .galeria img:nth-child(even) {
+        border-radius: 5px;
+      }
+
+      /* Formulario */
+      form {
+        display: flex;
+        flex-direction: column;
+        max-width: 400px;
+      }
+      input,
+      textarea {
+        margin-bottom: 10px;
+        padding: 8px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+      }
+
+      /* Botón hover */
+      button:hover {
+        background: #4caf50;
+        color: white;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      /* Navegación interna */
+      h1 {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Enlace para saltar al contenido -->
+    <a href="#inicio" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- Navegación -->
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Sección Inicio -->
+    <section id="inicio">
+      <h1>Bienvenido a mi sitio web</h1>
+      <p>
+        Este sitio demuestra accesibilidad, flexbox, grid, pseudo-clases y más.
+      </p>
+      <img src="imagen1.jpg" alt="Imagen de ejemplo 1" class="imagen" />
+    </section>
+
+    <!-- Sección Galería -->
+    <section id="galeria">
+      <h1>Galería de Imágenes</h1>
+      <div class="galeria">
+        <img src="imagen1.jpg" alt="imagen1" class="imagen" />
+        <img src="imagen2.jpg" alt="imagen2" class="imagen" />
+        <img src="imagen3.jpg" alt="imagen3" class="imagen" />
+        <img src="imagen4.jpg" alt="imagen4" class="imagen" />
+        <img src="imagen5.jpg" alt="imagen5" class="imagen" />
+      </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto">
+      <h1>Contacto</h1>
+      <p>¡Escríbenos! Nos encanta recibir mensajes.</p>
+      <form>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" />
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Mi Sitio Web</p>
+    </footer>
+  </body>
+</html>
